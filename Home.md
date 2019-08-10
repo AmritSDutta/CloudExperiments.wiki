@@ -16,15 +16,20 @@ Project : **gkeemailing**
    **sudo gcloud container clusters create gkeemailing \**
 
    **--num-nodes 1 \**
+
    **--enable-basic-auth \**
+
    **--issue-client-certificate \**
+
    **--zone asia-south1 \**
+
    **--no-enable-autoupgrade**
- 7. verify
+
+7. verify
 
    **kubectl get nodes**
 
- 8. Create the deployment.yaml (as in the proj), deploy and verify.
+8. Create the deployment.yaml (as in the proj), deploy and verify.
 
    **sudo kubectl apply -f deployment.yaml**
    **sudo kubectl get deployments**
