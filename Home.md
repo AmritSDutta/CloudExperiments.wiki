@@ -46,3 +46,56 @@ Project : **gkeemailing**
 10. findout the External IP , and access it. for test-
 
      `curl [EXTERNAL_IP]`
+
+
+
+
+
+
+
+
+Project : **emailing**
+Description: Objective is same as above but specially developed for AppEngine deployment.
+
+1. Create blank project from Spring initializer.
+2.  Apply changes of choice, at least one REST service.
+3. Run locally for test :
+     `mvn spring-boot:run`
+4. comment out "spring-boot-starter-tomcat" dependency, and add following dependency
+
+  `<dependency>`
+       `<groupId>javax.servlet</groupId>`
+       `<artifactId>javax.servlet-api</artifactId>`
+       `<version>3.1.0</version>`
+       `<scope>provided</scope>`
+   `</dependency>`
+
+5. Add following plugin
+`<plugins>`
+    `<!-- add appengine-maven-plugin -->`
+            `<plugin>`
+                `<groupId>com.google.cloud.tools</groupId>`
+                `<artifactId>appengine-maven-plugin</artifactId>`
+                `<version>1.3.1</version>`
+            `</plugin>`
+`</plugins>`
+
+6. Add appengine_web.xml for deployment descriptor- 
+  `mkdir -p src/main/webapp/WEB-INF/`
+  `touch src/main/webapp/WEB-INF/appengine-web.xml`
+
+7.     Add following context to appengine-web.xml-
+
+   `<appengine-web-app xmlns="http://appengine.google.com/ns/1.0">`
+        `<version>1</version>`
+        `<threadsafe>true</threadsafe>`
+        `<runtime>java8</runtime>`
+    `</appengine-web-app>`
+
+8. run following for local testing , app available in localhost:8080
+    `mvn appengine:run`
+
+9. Select PROJECT_ID and region for GCP , and run following command-
+      `mvn appengine:deploy`
+
+10. Previous step would output the URL for the app deployed, if successful.
