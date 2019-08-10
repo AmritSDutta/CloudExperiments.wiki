@@ -4,7 +4,9 @@ Project : **gkeemailing**
 2. Modify the blank project as required.
 
 3.Expose at least one endpoint for testing (REST service.)
+
 4. create docker file as in the repo.
+
 5. Build your container image using Cloud Build to build and docker push, but it happens on GCP. Replace PROJECT_ID  
   **gcloud builds submit --tag gcr.io/[ProjectID]/gkeemailing**
 
@@ -17,6 +19,7 @@ Project : **gkeemailing**
    **--no-enable-autoupgrade**
  7. verify
    **kubectl get nodes**
+
  8. Create the deployment.yaml (as in the proj), deploy and verify.
    **sudo kubectl apply -f deployment.yaml**
    **sudo kubectl get deployments**
