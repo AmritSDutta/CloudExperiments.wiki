@@ -94,11 +94,11 @@ Description: Objective is same as above but specially developed for AppEngine de
 
 6. Add appengine_web.xml for deployment descriptor- 
 
-  `mkdir -p src/main/webapp/WEB-INF/`
+    `mkdir -p src/main/webapp/WEB-INF/`
 
-  `touch src/main/webapp/WEB-INF/appengine-web.xml`
+    `touch src/main/webapp/WEB-INF/appengine-web.xml`
 
-7.     Add following context to appengine-web.xml-
+7. Add following context to appengine-web.xml-
 
         <appengine-web-app xmlns="http://appengine.google.com/ns/1.0">
 
