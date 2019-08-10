@@ -66,35 +66,31 @@ Description: Objective is same as above but specially developed for AppEngine de
 
 4. comment out "spring-boot-starter-tomcat" dependency, and add following dependency
 
-       `<dependency>`
+        <dependency> 
 
-         `<groupId>javax.servlet</groupId>`
+           <groupId>javax.servlet</groupId>
 
-         `<artifactId>javax.servlet-api</artifactId>`
+           <artifactId>javax.servlet-api</artifactId>
 
-         `<version>3.1.0</version>`
+           <version>3.1.0</version>
 
-         `<scope>provided</scope>`
+           <scope>provided</scope>
 
-       `</dependency>`
+        </dependency>`
 
 5. Add following plugin
 
-       `<plugins>`
-
           `<!-- add appengine-maven-plugin -->`
 
-            `<plugin>`
+             <plugin> 
 
-                `<groupId>com.google.cloud.tools</groupId>`
+                 <groupId>com.google.cloud.tools</groupId>
 
-                `<artifactId>appengine-maven-plugin</artifactId>`
+                 <artifactId>appengine-maven-plugin</artifactId>
 
-                `<version>1.3.1</version>`
+                <version>1.3.1</version>
 
-            `</plugin>`
-
-        `</plugins>`
+            </plugin>
 
 6. Add appengine_web.xml for deployment descriptor- 
 
@@ -104,15 +100,15 @@ Description: Objective is same as above but specially developed for AppEngine de
 
 7.     Add following context to appengine-web.xml-
 
-       `<appengine-web-app xmlns="http://appengine.google.com/ns/1.0">`
+        <appengine-web-app xmlns="http://appengine.google.com/ns/1.0">
 
-        `<version>1</version>`
+         <version>1</version>
 
-        `<threadsafe>true</threadsafe>`
+         <threadsafe>true</threadsafe>
 
-        `<runtime>java8</runtime>`
+         <runtime>java8</runtime>
 
-        `</appengine-web-app>`
+         </appengine-web-app>
 
 8. run following for local testing , app available in localhost:8080
 
