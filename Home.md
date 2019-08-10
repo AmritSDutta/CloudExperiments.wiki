@@ -64,22 +64,23 @@ Description: Objective is same as above but specially developed for AppEngine de
      `mvn spring-boot:run`
 4. comment out "spring-boot-starter-tomcat" dependency, and add following dependency
 
-  `<dependency>`
+      `<dependency>`
 
        `<groupId>javax.servlet</groupId>`
 
-       `<artifactId>javax.servlet-api</artifactId>`
+         `<artifactId>javax.servlet-api</artifactId>`
 
-       `<version>3.1.0</version>`
+         `<version>3.1.0</version>`
 
-       `<scope>provided</scope>`
+         `<scope>provided</scope>`
 
-   `</dependency>`
+       `</dependency>`
 
 5. Add following plugin
-`<plugins>`
 
-    `<!-- add appengine-maven-plugin -->`
+       `<plugins>`
+
+          `<!-- add appengine-maven-plugin -->`
 
             `<plugin>`
 
@@ -91,7 +92,7 @@ Description: Objective is same as above but specially developed for AppEngine de
 
             `</plugin>`
 
-`</plugins>`
+        `</plugins>`
 
 6. Add appengine_web.xml for deployment descriptor- 
   `mkdir -p src/main/webapp/WEB-INF/`
