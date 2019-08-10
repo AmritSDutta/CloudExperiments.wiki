@@ -9,21 +9,21 @@ Project : **gkeemailing**
 
 5. Build your container image using Cloud Build to build and docker push, but it happens on GCP. Replace PROJECT_ID  
 
-              **gcloud builds submit --tag gcr.io/[ProjectID]/gkeemailing**
+              gcloud builds submit --tag gcr.io/[ProjectID]/gkeemailing
 
 6. Create the cluster. Replace YOUR_GCP_ZONE
 
-   sudo gcloud container clusters create gkeemailing \
+   `sudo gcloud container clusters create gkeemailing \`
 
-   --num-nodes 1 \
+   `--num-nodes 1 \`
 
-   --enable-basic-auth \
+   `--enable-basic-auth \`
 
-   --issue-client-certificate \
+   `--issue-client-certificate \`
 
-   --zone asia-south1 \
+   `--zone asia-south1 \`
 
-   --no-enable-autoupgrade
+   `--no-enable-autoupgrade`
 
 7. verify
 
