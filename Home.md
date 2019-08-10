@@ -61,12 +61,14 @@ Description: Objective is same as above but specially developed for AppEngine de
 1. Create blank project from Spring initializer.
 2.  Apply changes of choice, at least one REST service.
 3. Run locally for test :
+
      `mvn spring-boot:run`
+
 4. comment out "spring-boot-starter-tomcat" dependency, and add following dependency
 
-      `<dependency>`
+       `<dependency>`
 
-       `<groupId>javax.servlet</groupId>`
+         `<groupId>javax.servlet</groupId>`
 
          `<artifactId>javax.servlet-api</artifactId>`
 
@@ -95,13 +97,14 @@ Description: Objective is same as above but specially developed for AppEngine de
         `</plugins>`
 
 6. Add appengine_web.xml for deployment descriptor- 
+
   `mkdir -p src/main/webapp/WEB-INF/`
 
   `touch src/main/webapp/WEB-INF/appengine-web.xml`
 
 7.     Add following context to appengine-web.xml-
 
-   `<appengine-web-app xmlns="http://appengine.google.com/ns/1.0">`
+       `<appengine-web-app xmlns="http://appengine.google.com/ns/1.0">`
 
         `<version>1</version>`
 
@@ -109,7 +112,7 @@ Description: Objective is same as above but specially developed for AppEngine de
 
         `<runtime>java8</runtime>`
 
-    `</appengine-web-app>`
+        `</appengine-web-app>`
 
 8. run following for local testing , app available in localhost:8080
 
