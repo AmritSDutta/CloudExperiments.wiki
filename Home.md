@@ -9,7 +9,7 @@ Project : **gkeemailing**
 
 5. Build your container image using Cloud Build to build and docker push, but it happens on GCP. Replace PROJECT_ID  
 
-`gcloud builds submit --tag gcr.io/[ProjectID]/gkeemailing`
+        `gcloud builds submit --tag gcr.io/[ProjectID]/gkeemailing`
 
 6. Create the cluster. Replace YOUR_GCP_ZONE
 
@@ -27,19 +27,22 @@ Project : **gkeemailing**
 
 7. verify
 
-`   kubectl get nodes`
+         `kubectl get nodes`
 
 8. Create the deployment.yaml (as in the proj), deploy and verify.
 
    `sudo kubectl apply -f deployment.yaml`
+
    `sudo kubectl get deployments`
+
    `sudo kubectl get pods`
 
 9. Create the file service.yaml, apply and verify.
 
-   sudo kubectl apply -f service.yaml
-   sudo kubectl get services
+     `sudo kubectl apply -f service.yaml`
+
+     `sudo kubectl get services`
 
 10. findout the External IP , and access it. for test-
 
-   `curl [EXTERNAL_IP]`
+        `curl [EXTERNAL_IP]`
