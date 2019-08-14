@@ -1,5 +1,5 @@
 # Welcome to the CloudExperiments wiki!
-Project : **gkeemailing**
+# Project : **gkeemailing**
 1. Create blank Spring boot project , with web as dependency.
 2. Modify the blank project as required.
 
@@ -56,19 +56,11 @@ Project : **gkeemailing**
 
   c) use the property like any other spring boot property from code.
 
+---------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------
 
 
-
-
-
-
-
-
-
-
-
-
-Project : **emailing**
+# Project : **emailing**
 
 Description: Objective is same as above but specially developed for AppEngine deployment.
 
