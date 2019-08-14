@@ -47,6 +47,20 @@ Project : **gkeemailing**
 
      `curl [EXTERNAL_IP]`
 
+11. Using secret -
+  a) Define a secret.yaml file as in the codebase. Secret should be converted to Base64 encoding.
+
+  b) in application.yaml file of Spring boot app, mention as follow-
+ 
+           sg.api.key=${SG_API_KEY}
+
+  c) use the property like any other spring boot property from code.
+
+
+
+
+
+
 
 
 
